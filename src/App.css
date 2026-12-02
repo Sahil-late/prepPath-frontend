@@ -1,0 +1,62 @@
+.no-scrollbar {
+    scrollbar-width: none;
+}
+
+@media screen and (min-width:320px) and (max-width:450px) {
+    :root {
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: small;
+    }
+
+    header {
+        padding-inline: 20px;
+    }
+}
+
+@media screen and (max-width:320px) {
+    :root {
+        font-size: 5.5px;
+    }
+
+    h1 {
+        font-size: small;
+    }
+
+    header {
+        padding-inline: 20px;
+    }
+}
+
+.menuIcon {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1px;
+}
+
+.menuIcon .lines {
+    width: 100%;
+    height: 3px;
+    background: #e4b879f1;
+    border-radius: 5px;
+}
+
+.skeletonBody {
+    background-image: linear-gradient(150deg, rgba(214, 213, 213, 0.408),rgba(128, 128, 128, 0.2));
+    animation: skeleton 2s ease-in infinite alternate-reverse;
+}
+
+@keyframes skeleton {
+    from {
+        opacity: 100%;
+    }
+    to {
+        opacity: 50%;
+    }
+}
